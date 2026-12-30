@@ -4,6 +4,10 @@
 
 This README only. The ETHRAEON assets live in the Eudaimonia V5.2 design system.
 
+## License
+
+This repository has no license file.
+
 ## Contact
 
 https://contact.ethraeon.ai/
